@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# production build
+dist/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.sln
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
